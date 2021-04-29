@@ -1,0 +1,1 @@
+>Help is pretty much the first command we worked on when developing out bot. WE have put a lot of hard work into our help page from scratch.
