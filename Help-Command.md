@@ -1,0 +1,1 @@
+Every robot needs a help screen for users to understand what you can and cannot do with it. In our case, we used embeds as objects and updated messages accordingly. It's not the most efficient, but its the best for the future.
